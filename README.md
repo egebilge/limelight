@@ -93,4 +93,4 @@ Read the [skill instructions](skills/limelight/SKILL.md) or inspect the [demo so
 
 ## License
 
-[MIT](LICENSE) © 2026 Ege Bilge
+MIT. The example images were made for this repository, and you may reuse them.
