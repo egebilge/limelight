@@ -13,6 +13,7 @@ For an original, self-contained example, open [the interactive study](assets/stu
 
 - On an existing project, inspect its public page, a representative product screen and its design tokens. Keep its mark, fonts, CTA conventions, localization, routes, analytics and accessibility behavior. Scope changes to the requested section. Use an existing demo if it already shows the right interaction.
 - For a new product, pick one visitor, their question, the object they work on and the outcome they can check. Choose a motif derived from that object. A simple working sample can carry the page before a live service exists. Identify simulated data clearly.
+- For a full page, map the product’s main capabilities to questions a visitor would ask. Choose a promise broad enough to cover the most important ones. Give each section a different job. A scheduling tool might let visitors choose a time in the demo, show how it handles a conflict in the diagram, and show the updated calendars in the result. For a single feature page, stay with that feature.
 - Write the shortest concrete headline that names that outcome. Pair it with one constraint or differentiator and one primary action the visitor can actually complete. Only include secondary proof such as customer names, numbers or deployment options with a source.
 
 ## Compose the page
@@ -33,7 +34,7 @@ Use deep ink, warm white and one signal color when starting without a brand. In 
 
 ## Make it work
 
-Give the visitor a small decision that changes the evidence. Connect the same object, names, units and numbers across the demo and explanation. Derive labels, charts and totals from one state. Make the first still frame useful. A diagram's labels should explain the relationship even if motion is off. Keep controls keyboard accessible, support reduced motion, and avoid mandatory scroll animation or automatic sound.
+Give the visitor a small decision that changes the evidence. When an example continues across sections, keep its names, units and numbers consistent. Give a new example its own context. Derive labels, charts and totals from one state. Make the first still frame useful. A diagram's labels should explain the relationship even if motion is off. Keep controls keyboard accessible, support reduced motion, and avoid mandatory scroll animation or automatic sound.
 
 For a collaboration product, show a conversation becoming an assigned item with the original context intact. For a physical product, let someone change a material and inspect the corresponding section drawing and dimensions. In an existing app, use the relevant pattern locally, such as a comparison in onboarding. Keep daily navigation and information density familiar.
 
@@ -48,5 +49,7 @@ For a full landing page, plan the still frame and the next ten seconds together.
 - **Budget for attention and power** with a visible pause control, reduced-motion stills, idle offscreen media and no timers in hidden tabs. Keep the page usable if autoplay is blocked. Do not capture scrolling to run the tour.
 
 ## Verify the result
+
+Read just the headline, demo choices, section headings and final action in order. Would a first-time visitor mistake one feature for the entire product? If two sections answer the same question, combine them or use one to show a missing part of the workflow.
 
 Match the deliverable to the request. For a review, give prioritized changes tied to the surface. For implementation, use the project's stack and test the result. Inspect the full scroll at wide and narrow widths, a short laptop height and the longest supported copy. Check the first visible part of the demo, navigation alignment against the viewport, sticky overlaps, contrast, keyboard focus and every state change. At narrow widths, redraw diagrams vertically or turn them into labeled steps. Keep real text readable. Observe a complete loop and interrupt it mid-step. Verify no surprise sound, reset, jump or focus change. Report any unverified states.

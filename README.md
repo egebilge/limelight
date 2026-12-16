@@ -1,6 +1,6 @@
 # Show the Product
 
-An Agent Skill for building product pages around **one thing a visitor can try**. It works with new products and existing sites, from the first headline through the interactive demo, technical diagrams and final action. It uses the project's own brand, components, language and stack.
+An Agent Skill for building product pages around **what visitors can try for themselves**. It works with new products and existing sites, from the first headline through the interactive demo, technical diagrams and final action. It uses the project's own brand, components, language and stack.
 
 ![Softcut demo with a waveform and a slider set to 0.6 seconds. A 20 second recording takes 14.4 seconds after the edit.](examples/softcut.webp)
 
@@ -36,7 +36,7 @@ For a manual installation, copy the whole [skill folder](skills/show-the-product
 - Identify a question the visitor can answer by doing something.
 - Pair a concise promise with a working, clearly labeled example.
 - Use motion to show the first action. Hand control to the visitor on interaction and respect reduced motion.
-- Trace the example through a diagram. Preserve its names, units and numbers across views.
+- Give each section a distinct question to answer. Keep shared examples consistent across the demo, diagrams and results.
 - Check the whole page on narrow and wide screens, with a keyboard and with longer translations.
 
 The [instructions](skills/show-the-product/SKILL.md) are framework independent. A short launch section can use one pattern. A complete redesign can use the whole sequence.
