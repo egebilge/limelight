@@ -1,31 +1,31 @@
-# Show the Product
+# Limelight
 
-An Agent Skill for building product pages around **what visitors can try for themselves**. It works with new products and existing sites, from the first headline through the interactive demo, technical diagrams and final action. It uses the project's own brand, components, language and stack.
+An Agent Skill for building cinematic product pages with interactive demos, expressive motion and responsive diagrams. It works with new products and existing sites, from the first headline through the interactive demo, technical diagrams and final action. It uses the project's own brand, components, language and stack.
 
 ![Softcut demo with a waveform and a slider set to 0.6 seconds. A 20 second recording takes 14.4 seconds after the edit.](examples/softcut.webp)
 
-The [interactive example](skills/show-the-product/assets/study.html) is a fictional audio editor. Open the HTML file locally. Watch the timeline move, then drag the slider or use the arrow keys to take over. Five phrases stay intact while four pauses change length. The waveform and the time saved update together. The example runs offline with no dependencies.
+The [interactive example](skills/limelight/assets/study.html) is a fictional audio editor. Open the HTML file locally. Watch the timeline move, then drag the slider or use the arrow keys to take over. Five phrases stay intact while four pauses change length. The waveform and the time saved update together. The example runs offline with no dependencies.
 
 ## Install
 
 ### Claude Code
 
 ```text
-/plugin marketplace add egebilge/show-the-product
-/plugin install show-the-product@show-the-product
+/plugin marketplace add egebilge/limelight
+/plugin install limelight@limelight
 ```
 
 ### Codex and other Agent Skills clients
 
 ```sh
-npx skills add egebilge/show-the-product
+npx skills add egebilge/limelight
 ```
 
-For a manual installation, copy the whole [skill folder](skills/show-the-product) into your agent's skills directory. Keep the assets alongside `SKILL.md`. The plugin and the direct install provide the same skill.
+For a manual installation, copy the whole [skill folder](skills/limelight) into your agent's skills directory. Keep the assets alongside `SKILL.md`. The plugin and the direct install provide the same skill.
 
 ## Try it
 
-> Use $show-the-product on our audio editor homepage. Let visitors change the length of a pause and see the revised running time. Keep our type and color palette.
+> Use $limelight on our audio editor homepage. Let visitors change the length of a pause and see the revised running time. Keep our type and color palette.
 
 > Redesign just the first screen of our project planner. Show a message becoming an assigned task and keep the original conversation one click away.
 
@@ -39,7 +39,7 @@ For a manual installation, copy the whole [skill folder](skills/show-the-product
 - Give each section a distinct question to answer. Keep shared examples consistent across the demo, diagrams and results.
 - Check the whole page on narrow and wide screens, with a keyboard and with longer translations.
 
-The [instructions](skills/show-the-product/SKILL.md) are framework independent. A short launch section can use one pattern. A complete redesign can use the whole sequence.
+The [instructions](skills/limelight/SKILL.md) are framework independent. A short launch section can use one pattern. A complete redesign can use the whole sequence.
 
 ## License
 

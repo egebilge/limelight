@@ -1,9 +1,9 @@
 ---
-name: show-the-product
+name: limelight
 description: Design, implement, or audit a product page, launch section, interactive demo, or technical explainer for any brand. Use when asked for a cinematic product hero with an animated backdrop, a looping walkthrough the visitor can take over, or technical diagrams. Keep the existing product identity and the scope of the requested surface.
 ---
 
-# Show the Product
+# Limelight
 
 Give visitors a concrete promise and a working example they can inspect in the first screen. Start from the product's own material. When a reference is provided, extract its rhythm, proportions and interaction patterns. Leave its brand, claims, code and artwork with the original owner.
 

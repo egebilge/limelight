@@ -1,12 +1,12 @@
 {
-  "name": "show-the-product",
+  "name": "limelight",
   "owner": { "name": "Ege Bilge", "url": "https://github.com/egebilge" },
   "metadata": {
     "description": "An Agent Skill for product pages with interactive walkthroughs and technical diagrams."
   },
   "plugins": [
     {
-      "name": "show-the-product",
+      "name": "limelight",
       "source": "./",
       "description": "Design a product page around one useful interaction, with motion, a clear outcome and responsive diagrams.",
       "version": "1.0.0",
