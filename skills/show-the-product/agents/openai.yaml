@@ -1,0 +1,4 @@
+interface:
+  display_name: "Show the Product"
+  short_description: "Design product pages around an interactive example"
+  default_prompt: "Use $show-the-product to design a page that demonstrates the product in its own visual identity."

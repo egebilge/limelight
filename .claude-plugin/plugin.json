@@ -1,0 +1,10 @@
+{
+  "name": "show-the-product",
+  "version": "1.0.0",
+  "description": "Build product pages around a working example. Pair a clear headline with a hands-on tour, a diagram of how it works and an action the visitor can take.",
+  "author": { "name": "Ege Bilge", "url": "https://github.com/egebilge" },
+  "homepage": "https://github.com/egebilge/show-the-product",
+  "repository": "https://github.com/egebilge/show-the-product",
+  "license": "MIT",
+  "keywords": ["product-design", "web-design", "landing-page", "interactive-demo", "motion", "accessibility", "skill"]
+}
